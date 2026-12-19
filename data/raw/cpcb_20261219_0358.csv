@@ -1,0 +1,398 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,CO,27,57,46
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,PM10,36,97,77
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,NH3,3,8,5
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,CO,25,36,30
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,OZONE,11,18,15
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,OZONE,23,24,24
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,NH3,NA,NA,NA
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,OZONE,26,26,26
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,NO2,19,42,31
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,PM2.5,33,90,61
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,PM10,72,177,118
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,NH3,4,6,5
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,SO2,4,12,8
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,OZONE,57,59,58
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,PM2.5,82,217,158
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,PM10,68,100,79
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,SO2,12,17,14
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,CO,24,31,26
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,CO,39,48,43
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,OZONE,27,35,32
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,NH3,NA,NA,NA
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,SO2,36,48,42
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,PM10,45,123,65
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,NH3,1,1,1
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,PM2.5,NA,NA,NA
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,OZONE,5,6,5
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,PM2.5,79,143,106
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,PM10,69,101,85
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,SO2,11,14,13
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,CO,55,67,63
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,OZONE,4,15,7
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,NH3,14,15,15
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,CO,56,59,57
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,PM2.5,36,77,53
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,OZONE,28,39,34
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,NH3,4,5,5
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,NH3,5,5,5
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,SO2,6,15,9
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,SO2,7,9,8
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,SO2,4,9,7
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,CO,40,68,50
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,NH3,NA,NA,NA
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,CO,16,23,18
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,OZONE,33,33,33
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,PM2.5,37,68,50
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,NH3,6,6,6
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,SO2,10,16,12
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,PM2.5,55,58,55
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,PM10,91,151,119
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,NH3,4,4,4
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,PM10,67,157,110
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,NO2,27,30,29
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,PM2.5,22,295,53
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,PM2.5,139,198,170
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,NO2,12,19,17
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,NO2,4,14,8
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,PM2.5,67,151,97
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,PM10,26,151,49
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,CO,24,37,28
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,CO,6,76,39
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,NO2,7,7,7
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,CO,51,57,53
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,OZONE,9,21,16
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,CO,16,88,55
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,NO2,5,9,7
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,PM10,44,103,70
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,CO,57,85,66
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,NO2,31,98,48
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,NH3,5,10,7
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,PM2.5,29,35,32
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,PM10,67,85,76
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,NO2,20,37,27
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,CO,42,50,46
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,CO,30,34,31
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,OZONE,0,1,0
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,NO2,34,39,37
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,NH3,0,0,0
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,CO,7,35,22
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,NO2,31,186,118
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,SO2,3,62,21
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,OZONE,2,19,7
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,PM10,18,127,68
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,NO2,1,1,1
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,NO2,27,72,41
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,NH3,4,6,5
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,SO2,12,72,27
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,PM10,22,147,58
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,CO,49,84,60
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,PM10,32,121,65
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,PM2.5,49,320,175
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,NO2,6,9,7
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,NH3,4,4,4
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,NO2,14,74,34
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,SO2,13,18,15
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,NH3,4,6,5
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,PM2.5,38,220,94
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,OZONE,1,1,1
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,PM2.5,33,85,60
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,PM10,49,140,90
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,SO2,0,88,19
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,CO,24,34,30
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,NH3,2,2,2
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,OZONE,22,22,22
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,NO2,14,21,17
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,SO2,6,9,7
+India,Chhattisgarh,Raipur,"Siltara Phase-II, Raipur - CECB",19-12-2026 07:00:00,21.371751,81.664929,PM2.5,12,59,35
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,OZONE,10,12,11
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,PM2.5,19,56,34
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,NO2,17,62,34
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",19-12-2026 08:00:00,26.2028636,91.70046436,SO2,34,40,35
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",19-12-2026 08:00:00,26.2028636,91.70046436,NH3,1,1,1
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",19-12-2026 07:00:00,27.308328,84.531742,NO2,0,1,1
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",19-12-2026 07:00:00,27.308328,84.531742,NH3,0,1,1
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",19-12-2026 07:00:00,27.308328,84.531742,SO2,15,17,16
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",19-12-2026 07:00:00,27.308328,84.531742,OZONE,23,27,25
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,PM10,NA,NA,NA
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,OZONE,9,18,13
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,PM2.5,68,283,158
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,NH3,5,8,5
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,PM2.5,59,92,78
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,PM2.5,102,137,114
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,NO2,4,5,4
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,SO2,4,9,7
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,NO2,18,44,30
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,NH3,4,9,6
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,CO,28,43,34
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,NO2,22,74,42
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,PM2.5,31,94,74
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,NO2,2,5,2
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,SO2,5,13,9
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,NO2,26,62,37
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,PM10,52,55,53
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,SO2,2,4,2
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,OZONE,15,16,15
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,NO2,34,72,45
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,SO2,15,18,16
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,OZONE,8,22,13
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,OZONE,28,29,29
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,CO,18,30,22
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,NO2,10,30,19
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,NH3,5,5,5
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,PM2.5,39,82,61
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,NO2,8,8,8
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,NH3,1,1,1
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,SO2,12,13,13
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,PM10,56,190,120
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,SO2,2,5,3
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,PM2.5,37,235,115
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,NH3,2,2,2
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,OZONE,15,27,19
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,PM2.5,63,85,74
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,NO2,NA,NA,NA
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,PM10,31,100,69
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,NO2,21,54,40
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,CO,19,32,26
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,SO2,2,3,3
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,CO,38,44,41
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,NO2,38,64,51
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,OZONE,14,36,26
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,PM2.5,32,103,70
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,SO2,22,24,23
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,SO2,20,20,20
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,NH3,4,4,4
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,SO2,13,16,14
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,OZONE,10,26,18
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,PM2.5,14,234,122
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,PM10,81,144,107
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,PM10,124,302,171
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,SO2,27,34,32
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,CO,NA,NA,NA
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,PM2.5,43,106,75
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,NH3,4,10,6
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,SO2,45,48,47
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,PM10,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,CO,107,108,108
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,CO,17,37,23
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,NO2,2,3,2
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,SO2,1,2,2
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,CO,7,19,12
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,CO,47,62,54
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,PM10,40,170,88
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,PM2.5,34,88,55
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,OZONE,NA,NA,NA
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,PM2.5,8,91,34
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,PM2.5,2,149,60
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,NH3,0,0,0
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,SO2,0,31,9
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",19-12-2026 08:00:00,26.2028636,91.70046436,PM10,44,142,87
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,NH3,NA,NA,NA
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,NO2,1,2,2
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,OZONE,5,5,5
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",19-12-2026 08:00:00,26.2028636,91.70046436,NO2,1,6,3
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,CO,14,26,18
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,OZONE,18,18,18
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,NO2,16,57,31
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,SO2,15,17,17
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,PM10,NA,NA,NA
+India,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1209,85.3647,CO,43,43,43
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,PM10,58,122,100
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,CO,19,23,21
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,PM2.5,61,90,71
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,NO2,21,34,28
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,PM2.5,45,157,67
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,NH3,7,8,8
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,SO2,14,17,15
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,PM10,58,93,79
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,PM2.5,73,95,82
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,SO2,12,19,16
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,PM10,66,71,66
+India,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",19-12-2026 07:00:00,27.308328,84.531742,CO,31,34,32
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,NO2,13,18,16
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,SO2,3,3,3
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,NH3,7,10,9
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,NO2,11,32,19
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,NH3,3,4,4
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,NO2,34,60,42
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,OZONE,11,17,15
+India,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",19-12-2026 08:00:00,15.83411,78.028546,PM10,39,76,54
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,NO2,19,27,23
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,SO2,14,27,16
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,NH3,1,2,2
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,NO2,30,30,30
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,PM10,128,154,142
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,PM10,73,95,84
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,PM10,33,62,45
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,NH3,1,2,2
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,CO,22,28,25
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,CO,57,64,59
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,OZONE,137,172,143
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,NO2,17,19,18
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,OZONE,5,8,6
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,NH3,3,3,3
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,OZONE,6,8,7
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,PM2.5,149,324,230
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,OZONE,0,4,2
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,PM10,131,164,144
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,NH3,10,11,10
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,SO2,12,13,13
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,OZONE,12,21,18
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,PM2.5,72,223,109
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,PM10,106,209,149
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,NH3,5,6,6
+India,Bihar,Patna,"Samanpura, Patna - BSPCB",19-12-2026 07:00:00,25.596727,85.085624,CO,2,8,6
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,OZONE,15,17,16
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,PM10,45,101,72
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,OZONE,6,6,6
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,PM2.5,63,188,105
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,NH3,2,2,2
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,SO2,NA,NA,NA
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,CO,NA,NA,NA
+India,Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",19-12-2026 07:00:00,24.952822,84.002396,OZONE,NA,NA,NA
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,PM2.5,43,168,96
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,PM10,56,131,100
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,NH3,8,15,11
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,CO,82,106,89
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,OZONE,19,38,33
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,PM2.5,50,157,88
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,OZONE,0,0,0
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,PM2.5,37,280,102
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,SO2,16,16,16
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,NH3,5,9,7
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,OZONE,13,21,17
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,NH3,1,3,2
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,SO2,17,23,19
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,NH3,1,1,1
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,SO2,7,11,9
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,PM10,70,92,81
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,NO2,18,40,28
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,SO2,9,27,13
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,CO,24,51,32
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,PM2.5,19,240,62
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,NO2,23,133,56
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,NH3,6,6,6
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,SO2,4,7,5
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,PM10,41,133,85
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,NO2,13,69,29
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,PM10,61,102,83
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,SO2,27,28,28
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,PM2.5,NA,NA,NA
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,CO,32,33,33
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,SO2,85,91,87
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,OZONE,43,43,43
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,SO2,8,20,14
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,CO,39,73,55
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,NO2,8,20,11
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,SO2,61,69,65
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,CO,44,81,57
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,OZONE,2,4,2
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,PM10,0,296,46
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,PM2.5,22,352,177
+India,Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",19-12-2026 07:00:00,22.08815,82.13737,NO2,19,24,22
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",19-12-2026 08:00:00,26.2028636,91.70046436,CO,100,105,103
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,NH3,NA,NA,NA
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,SO2,1,3,1
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,OZONE,0,7,2
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,NO2,18,33,25
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",19-12-2026 08:00:00,14.675886,77.593027,SO2,14,23,17
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,CO,21,21,21
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,PM2.5,64,243,166
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,CO,19,26,22
+India,Bihar,Munger,"Town Hall, Munger - BSPCB",19-12-2026 07:00:00,25.376776,86.471523,PM10,69,123,105
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,OZONE,36,39,38
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19-12-2026 08:00:00,16.711754,81.092095,OZONE,4,22,13
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",19-12-2026 08:00:00,16.316553,80.413302,OZONE,6,14,10
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,PM2.5,52,60,55
+India,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.1403345,85.3650192,PM10,92,104,95
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",19-12-2026 08:00:00,13.20488,79.097889,NO2,16,18,17
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 08:00:00,16.5150833,80.5181667,NO2,20,66,44
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,NO2,4,6,5
+India,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",19-12-2026 07:00:00,26.63086,84.90051,NH3,1,1,1
+India,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",19-12-2026 08:00:00,14.465052,78.824187,OZONE,10,20,11
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,PM2.5,9,412,85
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,PM10,12,459,96
+India,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",19-12-2026 07:00:00,26.11442,85.39813,CO,35,55,41
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,PM10,101,189,144
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,SO2,17,17,17
+India,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",19-12-2026 08:00:00,16.962488,82.229513,CO,80,111,97
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,NH3,3,3,3
+India,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",19-12-2026 07:00:00,25.586562,85.043586,CO,43,66,57
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,PM2.5,61,93,76
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,PM10,70,128,99
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,CO,74,82,77
+India,Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",19-12-2026 07:00:00,25.592539,85.227158,SO2,10,10,10
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,PM2.5,91,159,135
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,PM10,NA,NA,NA
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,NO2,19,22,21
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,NH3,NA,NA,NA
+India,Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",19-12-2026 07:00:00,25.610369,85.132568,SO2,48,57,53
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,PM2.5,68,303,164
+India,Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",19-12-2026 07:00:00,25.366336,87.117468,CO,69,71,70
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,PM2.5,87,321,204
+India,Bihar,Patna,"Muradpur, Patna - BSPCB",19-12-2026 07:00:00,25.619651,85.147382,NO2,11,13,12
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,PM10,104,134,121
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,NH3,7,10,8
+India,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",19-12-2026 08:00:00,18.292191,83.897173,SO2,13,19,16
+India,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",19-12-2026 08:00:00,13.67,79.35,SO2,1,7,3
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,CO,20,20,20
+India,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",19-12-2026 08:00:00,14.438164,79.966814,OZONE,15,23,18
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,SO2,14,15,15
+India,Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",19-12-2026 07:00:00,25.599486,85.113666,CO,39,40,40
+India,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",19-12-2026 08:00:00,16.9872867,81.7363176,PM10,76,170,106
+India,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",19-12-2026 08:00:00,16.186555,81.13219,CO,12,24,16
+India,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19-12-2026 08:00:00,15.499868,80.046599,NH3,3,3,3
+India,Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",19-12-2026 07:00:00,25.0328,85.41948,NO2,13,15,14
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,CO,36,38,37
+India,Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",19-12-2026 07:00:00,25.859655,85.77944,PM2.5,50,123,82
+India,Bihar,Sheohar,"Collectorate Building, Sheohar-BSPCB",19-12-2026 07:00:00,26.5092218,85.3019818,NO2,20,42,30
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,PM10,59,214,137
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,NO2,1,1,1
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,NH3,0,2,0
+India,Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",19-12-2026 07:00:00,26.568547,85.517364,SO2,5,13,8
+India,Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",19-12-2026 07:00:00,26.2271665,84.3570427,OZONE,6,9,7
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,PM2.5,123,369,263
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,PM10,106,267,168
+India,Bihar,Supaul,"Civil Lines, Supaul-BSPCB",19-12-2026 07:00:00,26.139288,86.633438,CO,7,81,51
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,OZONE,30,31,30
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,PM2.5,63,81,72
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",19-12-2026 08:00:00,16.509717,80.612222,SO2,12,22,17
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",19-12-2026 08:00:00,16.554731,80.64911,PM2.5,64,82,72
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,PM10,50,60,56
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19-12-2026 08:00:00,13.615387,79.40923,NO2,31,33,32
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,OZONE,9,25,16
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",19-12-2026 08:00:00,16.536107,80.594233,NH3,4,7,4
+India,Bihar,Saharsa,"Police Line, Saharsa - BSPCB",19-12-2026 07:00:00,25.892357,86.590325,PM10,98,412,184
+India,Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",19-12-2026 07:00:00,25.3279034,83.6062017,NO2,7,20,12
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,NH3,6,6,6
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,CO,23,51,30
+India,Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",19-12-2026 07:00:00,30.719859,76.738637,OZONE,2,4,3
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,PM10,57,126,91
+India,Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",19-12-2026 07:00:00,30.751462,76.762879,SO2,2,10,5
+India,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",19-12-2026 08:00:00,17.717901,83.317924,OZONE,1,1,1
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,PM2.5,129,316,195
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,NO2,13,91,30
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,NH3,0,19,2
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,NO2,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,NH3,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.696098,83.27331,PM2.5,3,165,116
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",19-12-2026 08:00:00,17.744546,83.300458,OZONE,7,12,8
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,NH3,3,4,4
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,PM2.5,42,293,119
+India,Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",19-12-2026 07:00:00,30.735567,76.775714,OZONE,4,9,5
+India,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",19-12-2026 08:00:00,27.103358,93.679645,OZONE,1,1,1
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,PM10,48,190,116
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,SO2,32,33,32
+India,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",19-12-2026 08:00:00,26.071318,91.87488,OZONE,10,11,10
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,PM10,33,70,52
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,NH3,NA,NA,NA
+India,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",19-12-2026 08:00:00,17.72,83.3,CO,59,97,74
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,PM10,29,106,53
+India,Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",19-12-2026 07:00:00,22.118125,83.140608,CO,21,24,23
+India,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",19-12-2026 08:00:00,26.1875,91.744194,PM10,24,284,130
+India,Chhattisgarh,Korba,"Rampur, Korba - CECB",19-12-2026 07:00:00,22.368195,82.746431,CO,13,26,17
+India,Assam,Guwahati,"IITG, Guwahati - PCBA",19-12-2026 08:00:00,26.2028636,91.70046436,PM2.5,9,34,19
+India,Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",19-12-2026 07:00:00,21.224231,81.40835,OZONE,2,2,2
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,PM2.5,0,319,39
+India,Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",19-12-2026 07:00:00,22.348441,82.549611,NH3,1,1,1
+India,Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",19-12-2026 07:00:00,22.12665,83.483212,NH3,2,2,2
