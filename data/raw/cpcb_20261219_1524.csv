@@ -1,0 +1,8 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,PM2.5,40,90,59
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,NH3,4,5,5
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,NO2,19,80,44
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,PM10,82,177,119
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,CO,9,87,34
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,SO2,4,9,7
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",19-12-2026 20:00:00,16.5150833,80.5181667,OZONE,14,52,40
