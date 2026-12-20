@@ -1,0 +1,22 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,PM10,60,99,81
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,OZONE,16,28,22
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,PM2.5,46,151,76
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,NH3,7,8,8
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,SO2,14,16,15
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,CO,19,21,20
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,OZONE,36,38,37
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,PM10,112,189,133
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,NO2,22,62,32
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,CO,25,39,32
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,SO2,14,23,17
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,PM2.5,55,97,73
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,NH3,5,6,5
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,NO2,18,33,24
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,NH3,3,8,5
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,CO,25,41,33
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,SO2,4,34,11
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 00:00:00,16.5150833,80.5181667,OZONE,35,59,46
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 00:00:00,14.675886,77.593027,PM2.5,56,96,77
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,PM10,46,121,73
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 00:00:00,13.20488,79.097889,NO2,16,19,17
