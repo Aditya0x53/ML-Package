@@ -1,0 +1,34 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,PM10,82,255,132
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,NH3,4,6,5
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,CO,29,53,40
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,OZONE,1,20,10
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,CO,25,36,31
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,PM2.5,44,207,68
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,SO2,14,16,15
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,PM10,68,113,91
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,PM10,71,103,85
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,NO2,18,33,25
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,NH3,3,8,5
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,OZONE,13,22,17
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,PM10,44,141,65
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,NO2,16,18,17
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,OZONE,36,39,37
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,NO2,21,34,28
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,OZONE,10,24,18
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 05:00:00,16.316553,80.413302,PM2.5,56,210,97
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,PM2.5,40,141,66
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,PM2.5,61,117,84
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,NH3,5,8,5
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,SO2,12,17,15
+India,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 05:00:00,16.711754,81.092095,CO,21,44,25
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 05:00:00,16.316553,80.413302,NO2,17,68,38
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 05:00:00,16.316553,80.413302,NH3,4,14,8
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 05:00:00,16.316553,80.413302,SO2,12,17,15
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,NO2,19,86,43
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 05:00:00,16.5150833,80.5181667,SO2,4,9,7
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,PM2.5,67,105,82
+India,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 05:00:00,14.675886,77.593027,SO2,14,23,17
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,NH3,7,8,8
+India,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 05:00:00,13.20488,79.097889,CO,19,22,20
+India,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 05:00:00,16.316553,80.413302,PM10,54,140,88
