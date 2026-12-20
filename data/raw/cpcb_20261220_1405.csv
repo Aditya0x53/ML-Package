@@ -1,0 +1,29 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,min_value,max_value,avg_value
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",20-12-2026 19:00:00,13.615387,79.40923,SO2,22,25,23
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",20-12-2026 19:00:00,13.615387,79.40923,CO,28,35,32
+India,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",20-12-2026 19:00:00,13.615387,79.40923,OZONE,30,31,31
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 19:00:00,16.5150833,80.5181667,PM2.5,55,141,77
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,NO2,21,40,29
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,CO,39,48,43
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,NO2,16,52,39
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,SO2,11,19,15
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,CO,30,40,35
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,NO2,20,37,27
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,NH3,5,6,5
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,OZONE,39,69,54
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,PM10,75,88,83
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,NH3,4,7,4
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 19:00:00,16.5150833,80.5181667,PM10,112,255,142
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,PM2.5,77,125,94
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,OZONE,25,59,43
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,SO2,17,18,18
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,SO2,13,18,15
+India,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 19:00:00,16.5150833,80.5181667,NO2,22,86,38
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,PM10,76,108,91
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,PM2.5,64,73,67
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,PM10,73,83,77
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,PM2.5,71,84,78
+India,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",20-12-2026 19:00:00,16.536107,80.594233,OZONE,32,55,43
+India,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",20-12-2026 19:00:00,16.509717,80.612222,NH3,6,10,7
+India,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",20-12-2026 19:00:00,16.554731,80.64911,CO,38,42,40
+India,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",20-12-2026 19:00:00,17.744546,83.300458,PM2.5,105,268,183
